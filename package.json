@@ -1,6 +1,6 @@
 {
   "name": "dsh-yu-memory",
-  "version": "3.0.1",
+  "version": "3.1.0",
   "description": "DSH 统一记忆：跨会话长期记忆 + 会淡忘的对话记忆。",
   "license": "MIT",
   "repository": {
@@ -23,6 +23,7 @@
     "client.js",
     "cordis.patch.yml",
     "lib",
+    "scripts",
     "CHANGELOG.md",
     "README.md",
     "LICENSE",
